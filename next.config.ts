@@ -7,12 +7,10 @@ const nextConfig: NextConfig = {
   basePath: isProd ? "/nextbites" : "",
   images: { unoptimized: true },
   trailingSlash: true,
-  partialPrefetching: false,
   /* config options here */
   experimental: {
     agentFeedback: true,
   },
-  cacheComponents: true,
   turbopack: {
     rules: {
       "*.css": {
